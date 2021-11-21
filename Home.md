@@ -35,5 +35,5 @@
 **KSwordKit** 里面的每部分都会在 [Wiki](https://github.com/keenlovelife/KSwordKit/wiki) 里面撰写文档，大家使用中遇到问题可以去查阅。
 
 # 当前已撰写的文档
-1. [如何在项目中使用KSwordKit？](https://github.com/keenlovelife/KSwordKit/wiki/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8-KSwordKit-%EF%BC%9F)
+1. [如何将KSwordKit添加到项目中 ？](https://github.com/keenlovelife/KSwordKit/wiki/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8-KSwordKit-%EF%BC%9F)
 2. [包管理器](https://github.com/keenlovelife/KSwordKit/wiki/%E5%8C%85%E7%AE%A1%E7%90%86%E5%99%A8)
