@@ -1,5 +1,5 @@
 # 如何使用 KSwordKit ？
-非常简单，KSwordKit里面提供的都是功能独立的程序包，并使用包管理器来轻松管理。
+非常简单，KSwordKit里面提供的都是功能独立的程序包，使用包管理器就可以轻松管理它们，下面介绍如何在项目中使用 KSwordKit 。
 
 # 下载 KSwordKit
 在 https://github.com/keenlovelife/KSwordKit/releases 下载最新release版本，如：
